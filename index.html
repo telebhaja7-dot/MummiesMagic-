@@ -3,81 +3,287 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MUMMIES MAGIC | Homemade Food & Bakery</title>
+    <title>Mummies Magic | Home Made Hygienic Food</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
-        body { background-color: #fffaf5; color: #333; line-height: 1.6; }
-        
-        /* Header & Hero */
-        header { background: linear-gradient(135deg, #d35400, #e67e22); color: white; text-align: center; padding: 50px 20px; }
-        header h1 { font-size: 2.4rem; letter-spacing: 2px; margin-bottom: 10px; text-transform: uppercase; }
-        header p { font-size: 1.1rem; opacity: 0.95; max-width: 500px; margin: 0 auto 20px; }
-        .btn { display: inline-block; background: #25D366; color: white; padding: 12px 28px; text-decoration: none; font-weight: bold; border-radius: 30px; font-size: 1rem; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
-        
-        /* Section Styling */
-        .container { max-width: 900px; margin: 40px auto; padding: 0 20px; }
-        h2 { text-align: center; color: #d35400; font-size: 1.8rem; margin-bottom: 25px; }
-        
-        /* Menu Grid */
-        .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
-        .card { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.06); border-top: 4px solid #e67e22; }
-        .card h3 { color: #2c3e50; margin-bottom: 8px; }
-        .card p { font-size: 0.92rem; color: #666; margin-bottom: 12px; }
-        .price { font-weight: bold; color: #d35400; font-size: 1.1rem; }
+        body { background-color: #fff9f2; color: #2d1e12; line-height: 1.6; }
 
-        /* Info Box */
-        .info-box { background: #fdf2e9; padding: 25px; border-radius: 12px; text-align: center; margin-top: 40px; }
-        .info-box p { margin-bottom: 8px; font-size: 1rem; }
+        /* Hero Banner */
+        header {
+            background: linear-gradient(135deg, #b31217, #e52d27);
+            color: #fff;
+            text-align: center;
+            padding: 45px 20px;
+            border-bottom: 5px solid #f1c40f;
+        }
+        .badge {
+            display: inline-block;
+            background: #f1c40f;
+            color: #7d0a0a;
+            font-weight: bold;
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        header p {
+            font-size: 1.05rem;
+            color: #ffeaa7;
+            margin-bottom: 22px;
+            font-weight: 500;
+        }
+        .cta-group { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+        .btn-wa {
+            background: #25D366;
+            color: white;
+            padding: 12px 26px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 30px;
+            font-size: 1rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+        }
+        .btn-call {
+            background: #f1c40f;
+            color: #7d0a0a;
+            padding: 12px 24px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 30px;
+            font-size: 1rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
 
-        /* Footer */
-        footer { background: #2c3e50; color: #bdc3c7; text-align: center; padding: 20px; margin-top: 50px; font-size: 0.9rem; }
+        /* Container & Headings */
+        .container { max-width: 950px; margin: 35px auto; padding: 0 18px; }
+        h2 {
+            text-align: center;
+            color: #b31217;
+            font-size: 1.75rem;
+            margin-bottom: 22px;
+            position: relative;
+        }
+        h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: #f1c40f;
+            margin: 8px auto 0;
+            border-radius: 2px;
+        }
+
+        /* Weekly Menu Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 18px;
+            margin-bottom: 40px;
+        }
+        .card {
+            background: #fff;
+            border-radius: 14px;
+            padding: 20px;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.07);
+            border-left: 5px solid #b31217;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .day-tag {
+            display: inline-block;
+            background: #fdebd0;
+            color: #b31217;
+            font-weight: bold;
+            font-size: 0.85rem;
+            padding: 3px 10px;
+            border-radius: 6px;
+            margin-bottom: 8px;
+            width: fit-content;
+        }
+        .card h3 { font-size: 1.2rem; color: #2c3e50; margin-bottom: 6px; }
+        .card p { font-size: 0.95rem; color: #555; margin-bottom: 14px; }
+        .card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px dashed #eee;
+            padding-top: 12px;
+        }
+        .price { font-size: 1.25rem; font-weight: bold; color: #b31217; }
+        .order-link {
+            background: #b31217;
+            color: #fff;
+            padding: 6px 14px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: bold;
+        }
+
+        /* Special Banner */
+        .ghugni-box {
+            background: linear-gradient(135deg, #f39c12, #f1c40f);
+            color: #4a1c00;
+            border-radius: 16px;
+            padding: 25px;
+            text-align: center;
+            margin-bottom: 40px;
+            box-shadow: 0 6px 16px rgba(243, 156, 18, 0.25);
+        }
+        .ghugni-box h3 { font-size: 1.6rem; margin-bottom: 6px; }
+        .ghugni-box p { font-size: 1.05rem; font-weight: 500; margin-bottom: 12px; }
+        .ghugni-price {
+            display: inline-block;
+            background: #b31217;
+            color: #fff;
+            padding: 6px 18px;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        /* Booking & Payment Box */
+        .info-card {
+            background: #fff;
+            border: 2px solid #f1c40f;
+            border-radius: 16px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        .info-card p { margin-bottom: 10px; font-size: 1rem; }
+        .upi-box {
+            background: #fff3cd;
+            border: 1px dashed #b31217;
+            padding: 12px 20px;
+            border-radius: 10px;
+            display: inline-block;
+            margin: 12px 0;
+            font-size: 1.15rem;
+            font-weight: bold;
+            color: #b31217;
+        }
+
+        footer {
+            background: #2c1608;
+            color: #f5cba7;
+            text-align: center;
+            padding: 22px 15px;
+            margin-top: 45px;
+            font-size: 0.9rem;
+        }
     </style>
 </head>
 <body>
 
     <header>
-        <h1>MUMMIES MAGIC</h1>
-        <p>Ghar jaisa swaad, pyaar se bana — Fresh Homemade Meals & Artisan Desserts in Kolkata</p>
-        <!-- Neeche 91XXXXXXXXXX ki jagah apna WhatsApp number daalein -->
-        <a href="https://wa.me/919800000000?text=Hello%20MUMMIES%20MAGIC!%20Mujhe%20order%20karna%20hai." class="btn">Order on WhatsApp</a>
+        <div class="badge">Freshly Cooked with Love ❤️</div>
+        <h1>Mummies Magic</h1>
+        <p>Home made hygienic food with mother's magic</p>
+        <div class="cta-group">
+            <a href="https://wa.me/916290006858?text=Hello%20Mummies%20Magic!%20Mujhe%20food%20order%20karna%20hai." class="btn-wa">Order on WhatsApp</a>
+            <a href="tel:+916290006858" class="btn-call">Call: +91 62900 06858</a>
+        </div>
     </header>
 
     <div class="container">
-        <h2>Our Specials</h2>
-        <div class="menu-grid">
+        <h2>Weekly Home Meal Menu</h2>
+        <div class="grid">
             <div class="card">
-                <h3>Korean Cream Cheese Buns</h3>
-                <p>Soft garlic-butter brioche filled with rich, sweetened cream cheese.</p>
-                <div class="price">₹149</div>
+                <div>
+                    <span class="day-tag">Monday</span>
+                    <h3>Veg Meal</h3>
+                    <p>Rice, Dal, 1 Sabji, 1 Papad, Chatni</p>
+                </div>
+                <div class="card-footer">
+                    <span class="price">₹70</span>
+                    <a href="https://wa.me/916290006858?text=Hello%20Mummies%20Magic!%20Mujhe%20Monday%20Veg%20Meal%20(₹70)%20book%20karna%20hai." class="order-link">Book Now</a>
+                </div>
             </div>
+
             <div class="card">
-                <h3>Midnight Tiramisu Tub</h3>
-                <p>Classic espresso-soaked layers with velvety mascarpone frosting.</p>
-                <div class="price">₹220</div>
+                <div>
+                    <span class="day-tag">Tuesday</span>
+                    <h3>Egg Meal</h3>
+                    <p>Rice, 1 Egg Curry, 1 Papad, Chatni</p>
+                </div>
+                <div class="card-footer">
+                    <span class="price">₹80</span>
+                    <a href="https://wa.me/916290006858?text=Hello%20Mummies%20Magic!%20Mujhe%20Tuesday%20Egg%20Meal%20(₹80)%20book%20karna%20hai." class="order-link">Book Now</a>
+                </div>
             </div>
+
             <div class="card">
-                <h3>Homestyle Special Thali</h3>
-                <p>Freshly cooked daily meal with sabzi, dal, rice, roti & homemade dessert.</p>
-                <div class="price">₹180</div>
+                <div>
+                    <span class="day-tag">Wednesday</span>
+                    <h3>Fish Meal</h3>
+                    <p>Rice, 1 Fish Curry, 1 Papad, Chatni</p>
+                </div>
+                <div class="card-footer">
+                    <span class="price">₹90</span>
+                    <a href="https://wa.me/916290006858?text=Hello%20Mummies%20Magic!%20Mujhe%20Wednesday%20Fish%20Meal%20(₹90)%20book%20karna%20hai." class="order-link">Book Now</a>
+                </div>
             </div>
+
             <div class="card">
-                <h3>Party & Bulk Combos</h3>
-                <p>Customized snack boxes and desserts for birthdays and small gatherings.</p>
-                <div class="price">Starting ₹499</div>
+                <div>
+                    <span class="day-tag">Thursday</span>
+                    <h3>Chicken Meal</h3>
+                    <p>Rice, Chicken 2 Piece, 1 Papad, Chatni</p>
+                </div>
+                <div class="card-footer">
+                    <span class="price">₹110</span>
+                    <a href="https://wa.me/916290006858?text=Hello%20Mummies%20Magic!%20Mujhe%20Thursday%20Chicken%20Meal%20(₹110)%20book%20karna%20hai." class="order-link">Book Now</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div>
+                    <span class="day-tag">Friday</span>
+                    <h3>Special Veg Meal</h3>
+                    <p>Rice, Dal, Saag, 1 Sabji, 1 Papad, Chatni</p>
+                </div>
+                <div class="card-footer">
+                    <span class="price">₹80</span>
+                    <a href="https://wa.me/916290006858?text=Hello%20Mummies%20Magic!%20Mujhe%20Friday%20Special%20Veg%20Meal%20(₹80)%20book%20karna%20hai." class="order-link">Book Now</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div>
+                    <span class="day-tag">Saturday (Morning Only)</span>
+                    <h3>Morning Breakfast</h3>
+                    <p>1 Plate Garam Ghugni, Chai / Coffee</p>
+                </div>
+                <div class="card-footer">
+                    <span class="price">₹50</span>
+                    <a href="https://wa.me/916290006858?text=Hello%20Mummies%20Magic!%20Mujhe%20Saturday%20Morning%20Breakfast%20(₹50)%20book%20karna%20hai." class="order-link">Book Now</a>
+                </div>
             </div>
         </div>
 
-        <div class="info-box">
-            <h2>Kitchen Details</h2>
-            <p><strong>Location:</strong> Kolkata, West Bengal</p>
-            <p><strong>Timings:</strong> 11:00 AM – 10:00 PM (All Days)</p>
-            <p><strong>Delivery:</strong> Freshly prepared on order • Local delivery available</p>
+        <div class="ghugni-box">
+            <h3>Mela Style Garam Ghugni with Special Tadka!</h3>
+            <p>Garma-garam tasty ghugni • Chai / Coffee ₹10 Extra</p>
+            <div class="ghugni-price">Only ₹50</div>
         </div>
-    </div>
 
-    <footer>
-        &copy; 2026 MUMMIES MAGIC Food Kitchen. All Rights Reserved.
-    </footer>
-
-</body>
-</html>
+        <h2>Snacks & Special Dishes</h2>
+        <div class="grid">
+            <div class="card">
+                <div>
+                    <span class="day-tag">Special Combo</span>
+                    <h3>Bengali Style Fried Rice & Alu Dum</h3>
+                    <p>Aromatic Bengali fried rice served with rich, homestyle Alu Dum.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="price">Ask Price</span>
+                    <a href="
